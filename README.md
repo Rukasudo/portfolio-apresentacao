@@ -1,11 +1,12 @@
 <p align="center">
-  <picture>
+  <a href="https://lucassilwa.netlify.app/"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/nome-parado.webp">
-    <img src="docs/nome.webp" width="100%" alt="Lucas Silva em letras góticas de cromo, girando em 3D sobre um chão xadrez. De costas, o nome vira pontos e depois código.">
-  </picture>
+    <img src="docs/nome.webp" width="100%" alt="Lucas Silva em letras góticas de cromo, girando em 3D sobre um chão xadrez. De costas, o nome vira pontos e depois código."></picture></a>
 </p>
 
 <p align="center"><em>Meu portfólio: um site em 3D que se desmancha em pontos e em código enquanto você rola a página.</em></p>
+
+<p align="center"><a href="https://lucassilwa.netlify.app/"><img src="docs/abrir.webp" width="270" alt="Abrir o site: lucassilwa.netlify.app"></a></p>
 
 <p align="center"><code>cromo</code> → <code>pontos</code> → <code>código</code></p>
 
